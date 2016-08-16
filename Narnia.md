@@ -14,4 +14,4 @@ C)[[budgie]]
 
 [[Lion]]
 
-<img src="http://www.pngall.com/wp-content/uploads/2016/03/Lion-PNG-Clipart-180x180.jpg" width="248">
+<img src="http://animal-dream.com/data_images/lion/lion6.jpg" width="248">
