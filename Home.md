@@ -3,7 +3,7 @@ What is your favourite book?
 A) [Narnia](What is your favorite character in Narnia%3F)   
 <img src="http://vignette3.wikia.nocookie.net/narnia/images/c/c5/The_chronicles_of_narnia-HD.jpg/revision/latest/scale-to-width-down/640?cb=20131209151453" width="248">
 
-B) [[Harry Potter]] (Who is your favorite creature in Harry Potter%3F)
+B) [[Harry Potter]] (Who is your favorite creature in Harry Potter?%3F)
 
 <img src="http://drinkinggamezone.com/img/games/movie/harry-potter-and-the-sorcerers-stone.jpg" width="248">
 
