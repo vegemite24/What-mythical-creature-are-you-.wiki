@@ -1,4 +1,4 @@
-What is your favourite book?
+
 
 A) [[Narnia]]   
 <img src="http://vignette3.wikia.nocookie.net/narnia/images/c/c5/The_chronicles_of_narnia-HD.jpg/revision/latest/scale-to-width-down/640?cb=20131209151453" width="248">
