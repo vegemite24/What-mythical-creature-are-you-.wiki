@@ -7,7 +7,7 @@ B) [Harry Potter](Who is your favorite creature in Harry Potter?%3F)
 
 <img src="http://drinkinggamezone.com/img/games/movie/harry-potter-and-the-sorcerers-stone.jpg" width="248">
 
-C) [[TheBFG]] 
+C) [TheBFG](Who is your favorite character in The BFG) 
 
 <img src="http://static1.squarespace.com/static/54d27fd4e4b0d87b5fd2212b/t/57084dc060b5e9d3f3eaf3f7/1460161986961/?" height="248">
 
