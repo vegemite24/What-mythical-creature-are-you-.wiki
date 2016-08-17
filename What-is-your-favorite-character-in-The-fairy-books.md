@@ -8,4 +8,4 @@ B)Jack Frost
 
 C) Goblin
 
-<img src="http://vignette1.wikia.nocookie.net/rainbow-magic-series/images/6/62/Goblin_pv.jpg" width="248">
+<img src="http://vignette1.wikia.nocookie.net/rainbow-magic-series/images/6/62/Goblin_pv.jpg" height="248">
