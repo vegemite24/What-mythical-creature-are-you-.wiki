@@ -8,3 +8,5 @@ B) Rino
 
 C) Gorilla
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Male_gorilla_in_SF_zoo.jpg/220px-Male_gorilla_in_SF_zoo.jpg" width="248">
+
