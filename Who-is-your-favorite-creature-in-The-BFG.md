@@ -2,7 +2,7 @@ A) [The BFG](what is your dream pet 8)
 
 <img src="http://echoba.se/wp-content/uploads/2016/07/bfg.png" width="248">
 
-B) [Blood bottler]((what is your dream pet 9)
+B) [Blood bottler](what is your dream pet 9)
 
 <img src="https://cdn1.lockerdome.com/uploads/2d25a4ab0848bc9788a6eef895dc40ffa0ce16561eb2e9f72d5bd65749128399_large" width="248">
 
