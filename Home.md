@@ -11,6 +11,6 @@ C) [TheBFG](Who is your favorite character in The BFG)
 
 <img src="http://static1.squarespace.com/static/54d27fd4e4b0d87b5fd2212b/t/57084dc060b5e9d3f3eaf3f7/1460161986961/?" height="248">
 
-D)[[The fairy Books]]
+D)[The fairy Books](What is your favorite character in The fairy books)
 
 <img src="http://d2arxad8u2l0g7.cloudfront.net/books/1328839024l/6387525.jpg" height="248">
