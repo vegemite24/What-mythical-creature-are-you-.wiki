@@ -8,4 +8,4 @@ B) Mouse
 
 C) Spider
 
-<img src="http://animal-dream.com/data_images/spider/spider3.jpg" width="248">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Mouse_spider.jpg/220px-Mouse_spider.jpg" width="248">
