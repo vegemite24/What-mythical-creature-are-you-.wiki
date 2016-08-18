@@ -1,0 +1,8 @@
+A) Lizard
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bartagame_fcm.jpg/250px-Bartagame_fcm.jpg" width="248">
+
+B) Wild Dog
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/African_wild_dog_%28Lycaon_pictus_pictus%29.jpg/220px-African_wild_dog_%28Lycaon_pictus_pictus%29.jpg" width="248">
+
