@@ -2,7 +2,7 @@ A) Dolphin
 
 <img src="http://kingofwallpapers.com/dolphin/dolphin-004.jpg" width="248">
 
-B) [Dugong](anser2)
+B) [Dugong]()
 
 <img src="https://haydensanimalfacts.files.wordpress.com/2014/12/dugong.jpg" width="248">
 
